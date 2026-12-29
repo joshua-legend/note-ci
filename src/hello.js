@@ -1,1 +1,1 @@
-export const hello = "맛집 노트 그냥-3";
+export const hello = "맛집 노트 멈추기-1";
