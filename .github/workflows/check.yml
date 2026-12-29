@@ -3,6 +3,8 @@ on: push
 jobs:
   check:
     runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Seoul
     steps:
       - run: date
       - uses: actions/checkout@v7
