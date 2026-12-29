@@ -1,4 +1,4 @@
 import { yen } from "./Price.js";
-import { discount } from "./sale.js";
+import { sale } from "./sale.js";
 
-export const saleLabel = (price, off) => yen(discount(price, off));
+export const saleLabel = (price, off) => yen(sale(price, off));
