@@ -1,0 +1,12 @@
+name: notify
+on:
+  push:
+    branches: [notify]
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: node src/notify.js
+        env:
+          NOTE_KEY: ${{ secrets.NOTE_KEY }}
