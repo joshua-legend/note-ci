@@ -32,3 +32,9 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
+  deploy:
+    needs: [check, build]
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "여기서 배포해요"
