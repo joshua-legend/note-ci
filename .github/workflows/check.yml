@@ -4,4 +4,4 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "안녕"
+      - run: npm test
