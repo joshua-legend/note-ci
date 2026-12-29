@@ -1,7 +1,0 @@
-name: deploy
-on: push
-jobs:
-  deploy:
-    runs-on: ubuntu-latest
-    steps:
-      - run: echo "여기서 배포해요"
