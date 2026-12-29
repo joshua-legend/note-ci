@@ -1,3 +1,3 @@
-import { sale } from "./sale.js";
+import { discount } from "./sale.js";
 
-export const coupon = (price) => sale(price, 10) - 100;
+export const coupon = (price) => discount(price, 10) - 100;
