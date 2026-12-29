@@ -4,6 +4,7 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
+      - run: date
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with:
