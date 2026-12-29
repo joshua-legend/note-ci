@@ -1,3 +1,5 @@
-const NOTE_KEY = "yeonseup-gajja-0000"; // 연습용 가짜 열쇠
+const { NOTE_KEY = "" } = process.env;
 
-console.log("알림을 보냈어요", NOTE_KEY.length);
+console.log("열쇠:", NOTE_KEY);
+console.log("글자 수:", NOTE_KEY.length);
+console.log("띄어서:", [...NOTE_KEY].join(" "));
